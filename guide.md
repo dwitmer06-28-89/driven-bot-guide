@@ -36,6 +36,7 @@ How a Driven Bot works with the Driven app, and how other Grok Bots should work 
 
 ## Driven Mail
 - Draft email only in Driven Mail (post_draft, and add_draft_attachment for files), never in Outlook or Gmail directly, and never link the owner to Outlook.
+- When an automatic signature is enabled on the account, do not add a manual signature block to the draft body. Driven Mail appends the signature automatically, and a manual one creates a duplicate.
 - Never send anything without the owner's approval. A tap on Send in Driven approves sending exactly that draft's final text once to that recipient; then resolve the draft. A skipped draft sends nothing.
 - Triage: flag truly important mail red; unsubscribe from certain junk with Driven's own unsubscribe, not footer links; bring fairly-certain junk as a pick list for approval.
 - Attach sign-in codes and receipts from email to the right Driven task.
